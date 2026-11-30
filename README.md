@@ -2,6 +2,12 @@
 
 ### [Store Page](https://store.steampowered.com/app/4412960/%E5%85%89%E4%B8%8E%E5%BD%B1%E4%B9%8B%E6%81%8B_Chiaroscuro_Lovers/?curator_clanid=4777282)
 
+### Details
+
+Extracted from build id `24617478`
+
+Translated with logfare/auto and multiple free models from pollinations
+
 ### How to install
 
 1. Download `script.rpy` from release
