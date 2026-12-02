@@ -8,6 +8,8 @@ Extracted from build id `24617478`
 
 Translated with logfare/auto and multiple free models from pollinations
 
+Some parts of the dialog and dialog choices is not translated (and I'm not gonna care so), Play with LunaTL OCR for the non translated part or smth
+
 ### How to install
 
 1. Download `script.rpy` from release
